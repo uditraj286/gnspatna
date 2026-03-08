@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admissions — Gyan Niketan School</title>
+    <meta
+      name="description"
+      content="Gyan Niketan School Patna offers world-class education from Kindergarten to Senior Secondary. Holistic learning, smart classrooms, and future-ready skills. Admissions open 2026-27."
+    />
+    <meta
+      name="keywords"
+      content="Gyan Niketan School, Patna, CBSE School, Best School in Patna, Admissions, Education"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- ========== PRELOADER ========== -->
+    <div id="preloader">
+      <img src="images/school_logo.png" alt="Loading..." />
+      <p>Gyan Niketan School</p>
+      <div class="preloader-bar"></div>
+    </div>
+
+    <!-- ========== SCROLL PROGRESS ========== -->
+    <div id="scrollProgress"></div>
+
+    <!-- ========== ANNOUNCEMENT TICKER ========== -->
+    <div id="announcement">
+      <div class="ticker-label">
+        <i class="fas fa-bullhorn" style="margin-right: 6px"></i> Latest
+      </div>
+      <div class="ticker-wrap">
+        <div class="ticker-content">
+          <span>Admissions Open for 2026-27 Session — Apply Now!</span>
+          <span>Annual Day Celebration on March 20, 2026</span>
+          <span>Gyan Niketan ranks among Top 10 Schools in Patna</span>
+          <span>CBSE Board Results: 98% Pass Rate — Congratulations!</span>
+          <span>New STEM & Robotics Lab inaugurated</span>
+          <span>Sports Day — Inter-House Championship starts July 4</span>
+          <span>Admissions Open for 2026-27 Session — Apply Now!</span>
+          <span>Annual Day Celebration on March 20, 2026</span>
+          <span>Gyan Niketan ranks among Top 10 Schools in Patna</span>
+          <span>CBSE Board Results: 98% Pass Rate — Congratulations!</span>
+          <span>New STEM & Robotics Lab inaugurated</span>
+          <span>Sports Day — Inter-House Championship starts July 4</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav id="navbar">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">
+          <img src="images/school_logo.png" alt="Gyan Niketan Logo" />
+          <span>Gyan Niketan</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li class="has-dropdown">
+            <a href="about.html">About <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="about.html">Our Legacy</a></li>
+              <li><a href="vision.html">Our Vision</a></li>
+            </ul>
+          </li>
+          <li><a href="index.html#education-journey">Academics</a></li>
+          <li><a href="admissions.html" class="active-link">Admissions</a></li>
+          <li><a href="index.html#why-learn">Facilities</a></li>
+          <li><a href="index.html#testimonials">Community</a></li>
+          <li><a href="#footer">Careers</a></li>
+          <li><a href="#footer">Contact</a></li>
+        </ul>
+        <button class="btn-login" id="loginBtn">Log In</button>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li>
+          <a href="index.html"><i class="fas fa-home"></i> Home</a>
+        </li>
+        <li>
+          <a href="about.html"><i class="fas fa-info-circle"></i> About Us</a>
+        </li>
+        <li>
+          <a href="vision.html"><i class="fas fa-eye"></i> Our Vision</a>
+        </li>
+        <li>
+          <a href="about.html#founder"
+            ><i class="fas fa-user-tie"></i> Founder's Desk</a
+          >
+        </li>
+        <li>
+          <a href="index.html#education-journey"
+            ><i class="fas fa-book-open"></i> Academics</a
+          >
+        </li>
+        <li>
+          <a href="admissions.html"
+            ><i class="fas fa-clipboard-list"></i> Admissions</a
+          >
+        </li>
+        <li>
+          <a href="about.html#gallery"><i class="fas fa-images"></i> Gallery</a>
+        </li>
+        <li>
+          <a href="index.html#why-learn"
+            ><i class="fas fa-school"></i> Facilities</a
+          >
+        </li>
+        <li>
+          <a href="index.html#testimonials"
+            ><i class="fas fa-comments"></i> Community</a
+          >
+        </li>
+        <li>
+          <a href="index.html#calendar"
+            ><i class="fas fa-calendar-alt"></i> Calendar</a
+          >
+        </li>
+        <li>
+          <a href="#footer"><i class="fas fa-envelope"></i> Contact</a>
+        </li>
+      </ul>
+      <button class="mobile-login-btn" id="mobileLoginBtn">
+        <i class="fas fa-sign-in-alt"></i> Log In / Portal
+      </button>
+      <div class="mobile-contact">
+        <a href="tel:+916122345678"
+          ><i class="fas fa-phone"></i> +91 612 234 5678</a
+        >
+        <a href="mailto:info@gyanniketanpatna.edu.in"
+          ><i class="fas fa-envelope"></i> info@gyanniketanpatna.edu.in</a
+        >
+      </div>
+      <div class="mobile-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <!-- ========== HEADER ========== -->
+    <div class="internal-header">
+      <div class="container">
+        <h1>Admissions</h1>
+        <p
+          style="
+            margin-top: 16px;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1.1rem;
+          "
+        >
+          Join our vibrant learning community. Admissions open for 2026-27.
+        </p>
+      </div>
+    </div>
+
+    <!-- ========== QUICK LINKS ========== -->
+    <section id="quick-links">
+      <div class="container">
+        <p class="section-label">Admissions Process</p>
+        <h2 class="section-title">Admission <span>Steps</span></h2>
+        <div class="quick-grid">
+          <div class="quick-card reveal">
+            <div class="quick-icon"><i class="fas fa-file-alt"></i></div>
+            <h4>Registration Enquiry</h4>
+            <p>
+              Parents of new students may click the link below to submit the
+              enquiry form for our school admissions process.
+            </p>
+          </div>
+          <div
+            class="quick-card highlight reveal"
+            style="transition-delay: 0.1s"
+          >
+            <div class="quick-icon"><i class="fas fa-credit-card"></i></div>
+            <h4>Fee Payment</h4>
+            <p>
+              You can click the link below and pay fees online via our
+              e-Learning portal conveniently and securely.
+            </p>
+          </div>
+          <div class="quick-card reveal" style="transition-delay: 0.2s">
+            <div class="quick-icon"><i class="fas fa-users"></i></div>
+            <h4>Parent Portal</h4>
+            <p>
+              Parents can click the link and access the parent portal, staying
+              connected with their child's progress.
+            </p>
+          </div>
+          <div class="quick-card reveal" style="transition-delay: 0.3s">
+            <div class="quick-icon"><i class="fas fa-sync-alt"></i></div>
+            <h4>Online Re-Registration</h4>
+            <p>
+              Parents of current students may register for the next academic
+              year by clicking the link below.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section id="faq">
+      <div class="container">
+        <p class="section-label" style="text-align: center">Have Questions?</p>
+        <h2 class="section-title reveal" style="text-align: center">
+          Frequently Asked <span>Questions</span>
+        </h2>
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button class="faq-question">
+              What is the admission process for new students?<span
+                class="faq-icon"
+                ><i class="fas fa-chevron-down"></i
+              ></span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                The admission process involves filling out an online enquiry
+                form, followed by document submission (birth certificate,
+                previous report cards, address proof). Students may be required
+                to take an aptitude assessment. Parents are invited for an
+                orientation session before final admission.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item reveal" style="transition-delay: 0.1s">
+            <button class="faq-question">
+              What curriculum does the school follow?<span class="faq-icon"
+                ><i class="fas fa-chevron-down"></i
+              ></span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                We follow the CBSE curriculum enriched with skill development
+                programs including STEM education, coding, robotics, art, music,
+                and sports. For senior secondary (XI-XII), we offer Science,
+                Commerce, and Humanities streams.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item reveal" style="transition-delay: 0.2s">
+            <button class="faq-question">
+              Does the school provide transportation?<span class="faq-icon"
+                ><i class="fas fa-chevron-down"></i
+              ></span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes, we provide AC bus transportation covering major areas of
+                Patna including Boring Road, Kankarbagh, Danapur, Rajendra
+                Nagar, and Patliputra Colony. GPS tracking is available for
+                parents. Annual transport fee is ₹15,000.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item reveal" style="transition-delay: 0.3s">
+            <button class="faq-question">
+              What extracurricular activities are offered?<span class="faq-icon"
+                ><i class="fas fa-chevron-down"></i
+              ></span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                We offer a wide range of activities including sports (cricket,
+                basketball, swimming, athletics), performing arts (music, dance,
+                drama), visual arts, robotics club, debate society, eco club,
+                literary club, and various inter-house competitions throughout
+                the year.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item reveal" style="transition-delay: 0.4s">
+            <button class="faq-question">
+              What are the school timings?<span class="faq-icon"
+                ><i class="fas fa-chevron-down"></i
+              ></span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                School hours are Monday to Friday: 8:00 AM to 2:30 PM, Saturday
+                (half-day): 8:00 AM to 12:30 PM. School office is open from 8:00
+                AM to 4:00 PM (Monday to Saturday).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section id="cta">
+      <div class="cta-bg">
+        <img src="images/cta_collage.png" alt="School Life" />
+      </div>
+      <div class="container">
+        <div class="cta-content reveal">
+          <p class="section-label">Work Together</p>
+          <h2>
+            Let's Secure Your
+            <span style="color: var(--red)">Child's Future</span>
+          </h2>
+          <p>
+            Join the Gyan Niketan family and give your child the gift of
+            world-class education with values that last a lifetime.
+          </p>
+          <a href="admissions.html" class="btn-primary"
+            >Apply Now <i class="fas fa-arrow-right"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer id="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="images/school_logo.png" alt="Gyan Niketan Logo" />
+            <h3 style="color: #fff; font-size: 1.1rem">Gyan Niketan School</h3>
+            <p>
+              Inspiring Excellence. Building Future Leaders since 1985.
+              Providing world-class CBSE education in Patna with a focus on
+              holistic student development.
+            </p>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="Twitter"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="YouTube"
+                ><i class="fab fa-youtube"></i
+              ></a>
+              <a href="#" aria-label="LinkedIn"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="vision.html">Vision</a></li>
+              <li><a href="index.html#education-journey">Academics</a></li>
+              <li><a href="admissions.html">Admissions</a></li>
+              <li><a href="index.html#why-learn">Facilities</a></li>
+              <li><a href="index.html#calendar">Calendar</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul>
+              <li>
+                <a href="#"
+                  ><i
+                    class="fas fa-map-marker-alt"
+                    style="width: 20px; color: var(--red)"
+                  ></i>
+                  Bailey Road, Patna, Bihar 800014</a
+                >
+              </li>
+              <li>
+                <a href="tel:+916122345678"
+                  ><i
+                    class="fas fa-phone"
+                    style="width: 20px; color: var(--red)"
+                  ></i>
+                  +91 612 234 5678</a
+                >
+              </li>
+              <li>
+                <a href="mailto:info@gyanniketanpatna.edu.in"
+                  ><i
+                    class="fas fa-envelope"
+                    style="width: 20px; color: var(--red)"
+                  ></i>
+                  info@gyanniketanpatna.edu.in</a
+                >
+              </li>
+              <li>
+                <a href="#"
+                  ><i
+                    class="fas fa-clock"
+                    style="width: 20px; color: var(--red)"
+                  ></i>
+                  Mon-Sat: 8:00 AM - 4:00 PM</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Newsletter</h4>
+            <p
+              style="
+                font-size: 0.85rem;
+                color: var(--gray-400);
+                margin-bottom: 16px;
+              "
+            >
+              Stay updated with school news and events. Subscribe to our
+              newsletter.
+            </p>
+            <div class="footer-newsletter">
+              <input type="email" placeholder="Enter your email" />
+              <button>Subscribe</button>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 Gyan Niketan School, Patna. All Rights Reserved. |
+            Designed with ❤️ for Excellence in Education
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ========== CHATBOT ========== -->
+    <div class="chat-launcher" id="chatLauncher" title="Chat with Gyanis AI">
+      <i class="fas fa-comment-dots"></i>
+    </div>
+    <div class="chat-window" id="chatWindow">
+      <div class="chat-header">
+        <div>
+          <h4>🤖 Gyanis AI</h4>
+          <span>Your School Assistant</span>
+        </div>
+        <button class="chat-close" id="chatClose">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="chat-msg bot">
+          Namaste! 🙏 I'm Gyanis AI, your virtual school assistant. Ask me about
+          admissions, fees, facilities, timings, or anything about Gyan Niketan
+          School!
+        </div>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chatInput" placeholder="Type your question..." />
+        <button class="chat-send" id="chatSend">
+          <i class="fas fa-paper-plane"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- ========== ACHIEVEMENTS RIBBON ========== -->
+    <section id="achievements">
+      <div class="achievements-scroll">
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+          <div>
+            <h5>Top 10 School in Patna</h5>
+            <p>Education World Ranking 2025</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-medal"></i></div>
+          <div>
+            <h5>98% Board Pass Rate</h5>
+            <p>CBSE Results 2025</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-star"></i></div>
+          <div>
+            <h5>Best STEM Program</h5>
+            <p>Bihar Education Awards</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-award"></i></div>
+          <div>
+            <h5>Green School Certification</h5>
+            <p>Eco-Friendly Campus</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon">
+            <i class="fas fa-chess-knight"></i>
+          </div>
+          <div>
+            <h5>State Chess Champions</h5>
+            <p>Inter-School Tournament 2025</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-robot"></i></div>
+          <div>
+            <h5>National Robotics Finalist</h5>
+            <p>TechFest India 2025</p>
+          </div>
+        </div>
+        <!-- Duplicate for seamless loop -->
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+          <div>
+            <h5>Top 10 School in Patna</h5>
+            <p>Education World Ranking 2025</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-medal"></i></div>
+          <div>
+            <h5>98% Board Pass Rate</h5>
+            <p>CBSE Results 2025</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-star"></i></div>
+          <div>
+            <h5>Best STEM Program</h5>
+            <p>Bihar Education Awards</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-award"></i></div>
+          <div>
+            <h5>Green School Certification</h5>
+            <p>Eco-Friendly Campus</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon">
+            <i class="fas fa-chess-knight"></i>
+          </div>
+          <div>
+            <h5>State Chess Champions</h5>
+            <p>Inter-School Tournament 2025</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-robot"></i></div>
+          <div>
+            <h5>National Robotics Finalist</h5>
+            <p>TechFest India 2025</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BACK TO TOP ========== -->
+    <button id="backToTop" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ========== LIVE VISITOR COUNT ========== -->
+    <div class="visitor-count">
+      <div class="visitor-dot"></div>
+      <span><strong id="visitorNum">247</strong> visitors online now</span>
+    </div>
+
+    <!-- ========== NOTIFICATION POPUP ========== -->
+    <div class="notification-popup" id="notifPopup">
+      <div class="notif-icon"><i class="fas fa-bell"></i></div>
+      <div class="notif-text">
+        <h5 id="notifTitle">Admissions Open!</h5>
+        <p id="notifMsg">
+          Session 2026-27 admissions are now open. Limited seats available.
+          Apply now!
+        </p>
+      </div>
+      <button class="notif-close" id="notifClose">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+
+
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script src="js/slider.js"></script>
+  </body>
+</html>

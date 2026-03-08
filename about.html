@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us — Gyan Niketan School</title>
+    <meta
+      name="description"
+      content="Gyan Niketan School Patna offers world-class education from Kindergarten to Senior Secondary. Holistic learning, smart classrooms, and future-ready skills. Admissions open 2026-27."
+    />
+    <meta
+      name="keywords"
+      content="Gyan Niketan School, Patna, CBSE School, Best School in Patna, Admissions, Education"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- ========== PRELOADER ========== -->
+    <div id="preloader">
+      <img src="images/school_logo.png" alt="Loading..." />
+      <p>Gyan Niketan School</p>
+      <div class="preloader-bar"></div>
+    </div>
+
+    <!-- ========== SCROLL PROGRESS ========== -->
+    <div id="scrollProgress"></div>
+
+    <!-- ========== ANNOUNCEMENT TICKER ========== -->
+    <div id="announcement">
+      <div class="ticker-label">
+        <i class="fas fa-bullhorn" style="margin-right: 6px"></i> Latest
+      </div>
+      <div class="ticker-wrap">
+        <div class="ticker-content">
+          <span>Admissions Open for 2026-27 Session — Apply Now!</span>
+          <span>Annual Day Celebration on March 20, 2026</span>
+          <span>Gyan Niketan ranks among Top 10 Schools in Patna</span>
+          <span>CBSE Board Results: 98% Pass Rate — Congratulations!</span>
+          <span>New STEM & Robotics Lab inaugurated</span>
+          <span>Sports Day — Inter-House Championship starts July 4</span>
+          <span>Admissions Open for 2026-27 Session — Apply Now!</span>
+          <span>Annual Day Celebration on March 20, 2026</span>
+          <span>Gyan Niketan ranks among Top 10 Schools in Patna</span>
+          <span>CBSE Board Results: 98% Pass Rate — Congratulations!</span>
+          <span>New STEM & Robotics Lab inaugurated</span>
+          <span>Sports Day — Inter-House Championship starts July 4</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav id="navbar">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">
+          <img src="images/school_logo.png" alt="Gyan Niketan Logo" />
+          <span>Gyan Niketan</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li class="has-dropdown">
+            <a href="about.html" class="active-link"
+              >About <i class="fas fa-chevron-down"></i
+            ></a>
+            <ul class="dropdown">
+              <li><a href="about.html">Our Legacy</a></li>
+              <li><a href="vision.html">Our Vision</a></li>
+            </ul>
+          </li>
+          <li><a href="index.html#education-journey">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="index.html#why-learn">Facilities</a></li>
+          <li><a href="index.html#testimonials">Community</a></li>
+          <li><a href="#footer">Careers</a></li>
+          <li><a href="#footer">Contact</a></li>
+        </ul>
+        <button class="btn-login" id="loginBtn">Log In</button>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li>
+          <a href="index.html"><i class="fas fa-home"></i> Home</a>
+        </li>
+        <li>
+          <a href="about.html"><i class="fas fa-info-circle"></i> About Us</a>
+        </li>
+        <li>
+          <a href="vision.html"><i class="fas fa-eye"></i> Our Vision</a>
+        </li>
+        <li>
+          <a href="about.html#founder"
+            ><i class="fas fa-user-tie"></i> Founder's Desk</a
+          >
+        </li>
+        <li>
+          <a href="index.html#education-journey"
+            ><i class="fas fa-book-open"></i> Academics</a
+          >
+        </li>
+        <li>
+          <a href="admissions.html"
+            ><i class="fas fa-clipboard-list"></i> Admissions</a
+          >
+        </li>
+        <li>
+          <a href="about.html#gallery"><i class="fas fa-images"></i> Gallery</a>
+        </li>
+        <li>
+          <a href="index.html#why-learn"
+            ><i class="fas fa-school"></i> Facilities</a
+          >
+        </li>
+        <li>
+          <a href="index.html#testimonials"
+            ><i class="fas fa-comments"></i> Community</a
+          >
+        </li>
+        <li>
+          <a href="index.html#calendar"
+            ><i class="fas fa-calendar-alt"></i> Calendar</a
+          >
+        </li>
+        <li>
+          <a href="#footer"><i class="fas fa-envelope"></i> Contact</a>
+        </li>
+      </ul>
+      <button class="mobile-login-btn" id="mobileLoginBtn">
+        <i class="fas fa-sign-in-alt"></i> Log In / Portal
+      </button>
+      <div class="mobile-contact">
+        <a href="tel:+916122345678"
+          ><i class="fas fa-phone"></i> +91 612 234 5678</a
+        >
+        <a href="mailto:info@gyanniketanpatna.edu.in"
+          ><i class="fas fa-envelope"></i> info@gyanniketanpatna.edu.in</a
+        >
+      </div>
+      <div class="mobile-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <!-- ========== HEADER ========== -->
+    <div class="internal-header">
+      <div class="container">
+        <h1>About Us</h1>
+        <p
+          style="
+            margin-top: 16px;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1.1rem;
+          "
+        >
+          Discover the legacy of Gyan Niketan School.
+        </p>
+      </div>
+    </div>
+
+    <!-- ========== STATS COUNTER ========== -->
+    <section id="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <div class="stat-number" data-target="40" data-suffix="+">0</div>
+            <div class="stat-label">Years of Excellence</div>
+          </div>
+          <div class="stat-item reveal" style="transition-delay: 0.1s">
+            <div class="stat-number" data-target="5000" data-suffix="+">0</div>
+            <div class="stat-label">Happy Alumni</div>
+          </div>
+          <div class="stat-item reveal" style="transition-delay: 0.2s">
+            <div class="stat-number" data-target="120" data-suffix="+">0</div>
+            <div class="stat-label">Expert Faculty</div>
+          </div>
+          <div class="stat-item reveal" style="transition-delay: 0.3s">
+            <div class="stat-number" data-target="98" data-suffix="%">0</div>
+            <div class="stat-label">Board Results</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WELCOME ========== -->
+    <section id="welcome">
+      <div class="container">
+        <div class="welcome-grid">
+          <div class="welcome-text reveal-left">
+            <p class="section-label">Our Story</p>
+            <h2 class="section-title">
+              Welcome to <span>Gyan Niketan</span> School
+            </h2>
+            <p>
+              At Gyan Niketan School, Patna, our team is committed to providing
+              the very best for every child and creating ever-better learning
+              outcomes within a caring environment where everyone feels happy,
+              safe, and secure.
+            </p>
+            <p style="margin-top: 12px">
+              With dedicated faculty and support from well-experienced
+              professional staff, every child is guided and motivated to develop
+              their full potential in all areas of education. We encourage
+              active participation in co-curricular activities, instilling
+              values of discipline, respect, and excellence.
+            </p>
+            <p style="margin-top: 12px">
+              Established in 1985, we have been a cornerstone of quality
+              education in Patna, nurturing generations of successful
+              individuals who have made their mark nationally and
+              internationally.
+            </p>
+          </div>
+          <div class="welcome-img reveal-right">
+            <img
+              src="images/welcome_students.png"
+              alt="Students studying at Gyan Niketan"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="founder">
+      <div class="container">
+        <p class="section-label">From the Desk</p>
+        <h2 class="section-title">Founder's <span>Message</span></h2>
+        <div class="founder-grid">
+          <div class="founder-img-wrapper reveal-left">
+            <div class="founder-img">
+              <img
+                src="images/principal.png"
+                alt="Founder of Gyan Niketan School"
+              />
+            </div>
+          </div>
+          <div class="founder-text reveal-right">
+            <blockquote>
+              "At Gyan Niketan School, we believe that education is not merely
+              about academics — it is about building character, nurturing
+              creativity, and empowering young minds to become responsible
+              global citizens. Our commitment to excellence extends beyond the
+              classroom, encompassing values, leadership, and a deep love for
+              learning that lasts a lifetime."
+            </blockquote>
+            <blockquote style="margin-top: 0">
+              "We are proud of our legacy of producing well-rounded individuals
+              who excel in every sphere of life. I invite you to be a part of
+              our vibrant learning community where every child is nurtured to
+              reach their fullest potential."
+            </blockquote>
+            <p class="founder-name">Dr. Arvind Kumar Singh</p>
+            <p class="founder-role">Founder, Gyan Niketan School, Patna</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CAMPUS GALLERY ========== -->
+    <section id="gallery">
+      <div class="container">
+        <p class="section-label" style="text-align: center">Our Campus</p>
+        <h2 class="section-title reveal" style="text-align: center">
+          Explore Our <span>World-Class Campus</span>
+        </h2>
+        <div class="gallery-grid">
+          <div class="gallery-item reveal">
+            <img src="images/smart_classroom.png" alt="Smart Classrooms" />
+            <div class="gallery-overlay"><span>Smart Classrooms</span></div>
+          </div>
+          <div class="gallery-item reveal" style="transition-delay: 0.1s">
+            <img
+              src="images/holistic_education.png"
+              alt="Art & Music Studios"
+            />
+            <div class="gallery-overlay"><span>Art & Music Studios</span></div>
+          </div>
+          <div class="gallery-item reveal" style="transition-delay: 0.2s">
+            <img src="images/future_skills.png" alt="Robotics Lab" />
+            <div class="gallery-overlay"><span>Robotics & STEM Lab</span></div>
+          </div>
+          <div class="gallery-item reveal" style="transition-delay: 0.3s">
+            <img src="images/global_curriculum.png" alt="Library" />
+            <div class="gallery-overlay">
+              <span>Library & Learning Center</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal" style="transition-delay: 0.4s">
+            <img src="images/welcome_students.png" alt="Study Areas" />
+            <div class="gallery-overlay"><span>Collaborative Spaces</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section id="testimonials">
+      <div class="container">
+        <p class="section-label" style="text-align: center">Testimonials</p>
+        <h2 class="section-title reveal" style="text-align: center">
+          What Parents Say <span>About Us</span>
+        </h2>
+        <div class="testimonial-slider">
+          <div class="testimonial-track">
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-quote">&ldquo;</div>
+                <p>
+                  I would like to thank Gyan Niketan School administration for
+                  giving us the chance to share our experience. I have seen huge
+                  improvement in my children's academics and overall
+                  personality. The teachers are dedicated and the school
+                  provides excellent facilities. I'm proud to be a Gyan Niketan
+                  parent!
+                </p>
+                <div class="testimonial-author">
+                  <img
+                    src="images/testimonial_parent1.png"
+                    alt="Mrs. Sunita Sharma"
+                  />
+                  <div class="testimonial-author-info">
+                    <h5>Mrs. Sunita Sharma</h5>
+                    <span>Parent</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-quote">&ldquo;</div>
+                <p>
+                  Gyan Niketan School has been instrumental in shaping my son's
+                  future. The STEM program is exceptional, and the faculty
+                  genuinely cares about each student's growth. My children have
+                  been studying here since kindergarten and I hope they will
+                  graduate from this wonderful school. Highly recommended!
+                </p>
+                <div class="testimonial-author">
+                  <img
+                    src="images/testimonial_parent2.png"
+                    alt="Mr. Rajesh Kumar"
+                  />
+                  <div class="testimonial-author-info">
+                    <h5>Mr. Rajesh Kumar</h5>
+                    <span>Parent</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-quote">&ldquo;</div>
+                <p>
+                  The holistic approach to education at Gyan Niketan is
+                  commendable. My daughter has excelled not just in academics
+                  but also in sports and arts. The school's emphasis on values
+                  and discipline has made a significant positive impact on her
+                  overall development. Best school in Patna!
+                </p>
+                <div class="testimonial-author">
+                  <img
+                    src="images/testimonial_parent3.png"
+                    alt="Mrs. Priya Singh"
+                  />
+                  <div class="testimonial-author-info">
+                    <h5>Mrs. Priya Singh</h5>
+                    <span>Parent</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-nav">
+            <button class="testimonial-dot active"></button>
+            <button class="testimonial-dot"></button>
+            <button class="testimonial-dot"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer id="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="images/school_logo.png" alt="Gyan Niketan Logo" />
+            <h3 style="color: #fff; font-size: 1.1rem">Gyan Niketan School</h3>
+            <p>
+              Inspiring Excellence. Building Future Leaders since 1985.
+              Providing world-class CBSE education in Patna with a focus on
+              holistic student development.
+            </p>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="Twitter"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="YouTube"
+                ><i class="fab fa-youtube"></i
+              ></a>
+              <a href="#" aria-label="LinkedIn"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="vision.html">Vision</a></li>
+              <li><a href="index.html#education-journey">Academics</a></li>
+              <li><a href="admissions.html">Admissions</a></li>
+              <li><a href="index.html#why-learn">Facilities</a></li>
+              <li><a href="index.html#calendar">Calendar</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul>
+              <li>
+                <a href="#"
+                  ><i
+                    class="fas fa-map-marker-alt"
+                    style="width: 20px; color: var(--red)"
+                  ></i>
+                  Bailey Road, Patna, Bihar 800014</a
+                >
+              </li>
+              <li>
+                <a href="tel:+916122345678"
+                  ><i
+                    class="fas fa-phone"
+                    style="width: 20px; color: var(--red)"
+                  ></i>
+                  +91 612 234 5678</a
+                >
+              </li>
+              <li>
+                <a href="mailto:info@gyanniketanpatna.edu.in"
+                  ><i
+                    class="fas fa-envelope"
+                    style="width: 20px; color: var(--red)"
+                  ></i>
+                  info@gyanniketanpatna.edu.in</a
+                >
+              </li>
+              <li>
+                <a href="#"
+                  ><i
+                    class="fas fa-clock"
+                    style="width: 20px; color: var(--red)"
+                  ></i>
+                  Mon-Sat: 8:00 AM - 4:00 PM</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Newsletter</h4>
+            <p
+              style="
+                font-size: 0.85rem;
+                color: var(--gray-400);
+                margin-bottom: 16px;
+              "
+            >
+              Stay updated with school news and events. Subscribe to our
+              newsletter.
+            </p>
+            <div class="footer-newsletter">
+              <input type="email" placeholder="Enter your email" />
+              <button>Subscribe</button>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 Gyan Niketan School, Patna. All Rights Reserved. |
+            Designed with ❤️ for Excellence in Education
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ========== CHATBOT ========== -->
+    <div class="chat-launcher" id="chatLauncher" title="Chat with Gyanis AI">
+      <i class="fas fa-comment-dots"></i>
+    </div>
+    <div class="chat-window" id="chatWindow">
+      <div class="chat-header">
+        <div>
+          <h4>🤖 Gyanis AI</h4>
+          <span>Your School Assistant</span>
+        </div>
+        <button class="chat-close" id="chatClose">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="chat-msg bot">
+          Namaste! 🙏 I'm Gyanis AI, your virtual school assistant. Ask me about
+          admissions, fees, facilities, timings, or anything about Gyan Niketan
+          School!
+        </div>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chatInput" placeholder="Type your question..." />
+        <button class="chat-send" id="chatSend">
+          <i class="fas fa-paper-plane"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- ========== ACHIEVEMENTS RIBBON ========== -->
+    <section id="achievements">
+      <div class="achievements-scroll">
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+          <div>
+            <h5>Top 10 School in Patna</h5>
+            <p>Education World Ranking 2025</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-medal"></i></div>
+          <div>
+            <h5>98% Board Pass Rate</h5>
+            <p>CBSE Results 2025</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-star"></i></div>
+          <div>
+            <h5>Best STEM Program</h5>
+            <p>Bihar Education Awards</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-award"></i></div>
+          <div>
+            <h5>Green School Certification</h5>
+            <p>Eco-Friendly Campus</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon">
+            <i class="fas fa-chess-knight"></i>
+          </div>
+          <div>
+            <h5>State Chess Champions</h5>
+            <p>Inter-School Tournament 2025</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-robot"></i></div>
+          <div>
+            <h5>National Robotics Finalist</h5>
+            <p>TechFest India 2025</p>
+          </div>
+        </div>
+        <!-- Duplicate for seamless loop -->
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+          <div>
+            <h5>Top 10 School in Patna</h5>
+            <p>Education World Ranking 2025</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-medal"></i></div>
+          <div>
+            <h5>98% Board Pass Rate</h5>
+            <p>CBSE Results 2025</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-star"></i></div>
+          <div>
+            <h5>Best STEM Program</h5>
+            <p>Bihar Education Awards</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-award"></i></div>
+          <div>
+            <h5>Green School Certification</h5>
+            <p>Eco-Friendly Campus</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon">
+            <i class="fas fa-chess-knight"></i>
+          </div>
+          <div>
+            <h5>State Chess Champions</h5>
+            <p>Inter-School Tournament 2025</p>
+          </div>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon"><i class="fas fa-robot"></i></div>
+          <div>
+            <h5>National Robotics Finalist</h5>
+            <p>TechFest India 2025</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BACK TO TOP ========== -->
+    <button id="backToTop" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ========== LIVE VISITOR COUNT ========== -->
+    <div class="visitor-count">
+      <div class="visitor-dot"></div>
+      <span><strong id="visitorNum">247</strong> visitors online now</span>
+    </div>
+
+    <!-- ========== NOTIFICATION POPUP ========== -->
+    <div class="notification-popup" id="notifPopup">
+      <div class="notif-icon"><i class="fas fa-bell"></i></div>
+      <div class="notif-text">
+        <h5 id="notifTitle">Admissions Open!</h5>
+        <p id="notifMsg">
+          Session 2026-27 admissions are now open. Limited seats available.
+          Apply now!
+        </p>
+      </div>
+      <button class="notif-close" id="notifClose">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+
+
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script src="js/slider.js"></script>
+  </body>
+</html>
